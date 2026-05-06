@@ -13,14 +13,14 @@
   ---
 
   ## Linguagens Estudadas:
-  - Python;
+  - 🐍Python;
   - C++
 
     ---
 
     # Meu sonho é:
     - ✈️Viajar fora;
-    - Estudar fora;
-    - Me formar em Gastronomia.
+    -📚Estudar fora;
+    -  👩‍🍳Me formar em Gastronomia.
 
       
